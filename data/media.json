@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "The Silent Forest",
+    "author": "Kevin Hartley",
+    "category": "Book",
+    "publication_date": "2023-04-12"
+  },
+  {
+    "id": 2,
+    "name": "Space Beyond Stars",
+    "author": "Amelia Rogers",
+    "category": "Book",
+    "publication_date": "2024-01-08"
+  },
+  {
+    "id": 3,
+    "name": "Digital Dreams",
+    "author": "Lucas Benton",
+    "category": "Book",
+    "publication_date": "2022-09-30"
+  },
+  {
+    "id": 5,
+    "name": "Ocean Secrets",
+    "author": "Olivia Carter",
+    "category": "Film",
+    "publication_date": "2023-05-27"
+  },
+  {
+    "id": 6,
+    "name": "Future AI Revolution",
+    "author": "Dr. Hannah Wells",
+    "category": "Magazine",
+    "publication_date": "2025-02-15"
+  },
+  {
+    "id": 7,
+    "name": "Life & Tech Weekly",
+    "author": "TechWorld Media",
+    "category": "Magazine",
+    "publication_date": "2024-07-09"
+  },
+  {
+    "id": 8,
+    "name": "Legends of the Sky",
+    "author": "Adrian Knight",
+    "category": "Film",
+    "publication_date": "2022-03-04"
+  },
+  {
+    "id": 9,
+    "name": "The Mind Connection",
+    "author": "Prof. Sarah Dalton",
+    "category": "Book",
+    "publication_date": "2021-08-21"
+  },
+  {
+    "id": 10,
+    "name": "Creative Design Trends",
+    "author": "DesignHub Editorial Team",
+    "category": "Magazine",
+    "publication_date": "2025-01-02"
+  },
+  {
+    "id": 11,
+    "name": "Test Book",
+    "publication_date": "2025-01-01",
+    "author": "Test Author",
+    "category": "Book"
+  }
+]
